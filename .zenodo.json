@@ -1,1 +1,31 @@
-{"title": "Pre-registration, Amendment A: independent external validation of physics-informed augmentation for powder X-ray diffraction space-group classification", "description": "<p>Amendment A (Stage 2) of the pre-registration first archived at doi:10.5281/zenodo.24208531 (Stage 1, 2026-11-13). Registered on 2026-11-20, before any model saw a measured pattern. It adds only the items §3 allows: the hashes of the unlabeled cohort manifest and the separately hashed label file, twin levels and clusters, the hashes of every new checkpoint with run logs, the code and mock-cohort analysis hashes, the environment lock and freezes, the scoring device, and the realized cohort size, label audit and power. The amended pre-registration (§12 deviations) is in <code>preregistration/</code>; the amendment is in <code>preregistration/amendmentA/</code>. Hashes only: data, labels, checkpoints and code are released with the journal paper. Sole author: Kishan Paschapur.</p><p>Licence scope: CC BY 4.0 applies to the pre-registration files (<code>preregistration/</code>), the README and this metadata only. <code>paper.pdf</code> is the author's version of the IEEE ONCON 2026 paper, copyright IEEE, and <code>cv.pdf</code> is the author's CV; neither is licensed under CC BY.</p>", "creators": [{"name": "Paschapur, Kishan", "affiliation": "Independent Researcher"}], "upload_type": "publication", "publication_type": "other", "access_right": "open", "language": "eng", "keywords": ["powder X-ray diffraction", "space-group classification", "data augmentation", "pre-registration", "external validation", "deep learning"], "license": "cc-by-4.0"}
+{
+ "title": "Code and pre-registration for: Physics-informed augmentation improves space-group classification of measured powder diffraction patterns",
+ "description": "<p>Code release accompanying the journal paper (submitted to J. Appl. Cryst.), as a further version of the record first archived at doi:10.5281/zenodo.24208531 (Stage 1, 2026-11-13). It adds <code>code/</code>: simulation and augmentation, training, blind scoring, the registered analysis, the cohort builder, the cloud run scripts, the registration tooling, the unregistered analyses written after Stage 3 (marked as such) and the figure scripts. The 102 registered code files are unchanged and can be checked against <code>preregistration/amendmentA/code.sha256</code>. Checkpoints, the cohort manifest and labels, and per-pattern predictions are in a separate Zenodo dataset record, doi:10.5281/zenodo.24844357. Sole author: Kishan Paschapur.</p><p>Licences: <code>code/</code> is MIT; the pre-registration files, the README and this metadata are CC BY 4.0. <code>paper.pdf</code> is the author's version of the IEEE ONCON 2026 paper, copyright IEEE, and <code>cv.pdf</code> is the author's CV; neither is licensed under CC BY.</p>",
+ "creators": [
+  {
+   "name": "Paschapur, Kishan",
+   "affiliation": "Independent Researcher, Fremont, California, USA"
+  }
+ ],
+ "upload_type": "software",
+ "access_right": "open",
+ "language": "eng",
+ "keywords": [
+  "powder X-ray diffraction",
+  "space-group classification",
+  "data augmentation",
+  "pre-registration",
+  "external validation",
+  "deep learning",
+  "code"
+ ],
+ "license": "cc-by-4.0",
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.24844357",
+   "relation": "isSupplementedBy",
+   "scheme": "doi",
+   "resource_type": "dataset"
+  }
+ ]
+}

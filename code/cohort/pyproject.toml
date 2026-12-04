@@ -1,0 +1,18 @@
+[project]
+name = "pxrd-cohort-builder"
+version = "0.1.0"
+description = "Environment for building the measured-pattern cohort (opXRD, RRUFF) for the pre-registered external validation: structure matching, CIF space groups, wavelength conversion. Kept apart from cod/.venv, which the conference results and IR's study-guide labs depend on."
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "pymatgen",
+    "gemmi",
+    "Dans_Diffraction==3.4.0",  # same as cod/.venv: the conference paper's Hermann-Mauguin conversion (§6.3)
+    "numpy",
+    "pandas",
+    "pyarrow",
+    "scipy",
+    "pytest",
+]
+
+[tool.uv]
+package = false

@@ -39,7 +39,7 @@ Models trained on simulated powder X-ray diffraction (PXRD) patterns can do well
 - Structure duplicates inherited from the published split limit what synthetic test accuracy says about unseen structures.
 
 ## Code and data
-- The training and evaluation code will be released with the journal paper (see the pre-registration below). Until then it is available on request (reachtokishan@gmail.com).
+- The training, scoring and analysis code is in [`code/`](code/) (MIT licence), released with the journal paper; see [`code/README.md`](code/README.md) for how to check it against the registered hashes.
 - COD is public.
 - The 20 measured patterns were provided privately by the SIMPOD authors and are not redistributed here.
 
@@ -51,7 +51,7 @@ The conference result rests on 20 measured patterns. A journal extension tests i
 The extension is by Kishan Paschapur alone (Independent Researcher). Pranav Kulkarni, co-author of the conference paper above, reviewed and approved the pre-registration but is not an author of the extension.
 
 - **Pre-registration:** [`preregistration/PREREGISTRATION_external_validation.md`](preregistration/PREREGISTRATION_external_validation.md), registered on 2026-11-13 at tag `prereg-stage1` and archived on Zenodo: [10.5281/zenodo.24208531](https://doi.org/10.5281/zenodo.24208531). Amendment A (cohort, checkpoints, scoring device; 2026-11-20) is in `preregistration/amendmentA/` at tag `prereg-amendmentA`.
-- **Locked code and inputs:** [`preregistration/SHA256SUMS`](preregistration/SHA256SUMS) records the SHA-256 of every code file and training input the pre-registration locks. The code is released with the journal paper and can be checked against these hashes.
+- **Locked code and inputs:** [`preregistration/SHA256SUMS`](preregistration/SHA256SUMS) records the SHA-256 of every code file and training input the pre-registration locks. The code is now in [`code/`](code/) and can be checked against these hashes. Checkpoints, the cohort manifest and labels, and per-pattern predictions are in a separate Zenodo dataset record: [10.5281/zenodo.24844357](https://doi.org/10.5281/zenodo.24844357).
 <!-- prereg:end -->
 
 ## Citation
