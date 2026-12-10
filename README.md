@@ -52,6 +52,7 @@ The extension is by Kishan Paschapur alone (Independent Researcher). Pranav Kulk
 
 - **Pre-registration:** [`preregistration/PREREGISTRATION_external_validation.md`](preregistration/PREREGISTRATION_external_validation.md), registered on 2026-11-13 at tag `prereg-stage1` and archived on Zenodo: [10.5281/zenodo.24208531](https://doi.org/10.5281/zenodo.24208531). Amendment A (cohort, checkpoints, scoring device; 2026-11-20) is in `preregistration/amendmentA/` at tag `prereg-amendmentA`.
 - **Locked code and inputs:** [`preregistration/SHA256SUMS`](preregistration/SHA256SUMS) records the SHA-256 of every code file and training input the pre-registration locks. The code is now in [`code/`](code/) and can be checked against these hashes. Checkpoints, the cohort manifest and labels, and per-pattern predictions are in a separate Zenodo dataset record: [10.5281/zenodo.24844357](https://doi.org/10.5281/zenodo.24844357).
+- **Preprint:** "Physics-informed augmentation improves space-group classification of measured powder diffraction patterns", ChemRxiv, 8 December 2026: [10.26434/chemrxiv.15013534/v1](https://doi.org/10.26434/chemrxiv.15013534/v1).
 <!-- prereg:end -->
 
 ## Citation
@@ -61,5 +62,13 @@ The extension is by Kishan Paschapur alone (Independent Researcher). Pranav Kulk
   author = {Paschapur, Kishan and Kulkarni, Pranav},
   year   = {2026},
   note   = {Accepted at IEEE ONCON 2026}
+}
+
+@misc{paschapur2026pxrdmeasured,
+  title  = {Physics-informed augmentation improves space-group classification of measured powder diffraction patterns},
+  author = {Paschapur, Kishan},
+  year   = {2026},
+  howpublished = {ChemRxiv preprint},
+  doi    = {10.26434/chemrxiv.15013534/v1}
 }
 ```
